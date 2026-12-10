@@ -1,23 +1,31 @@
 import dayjs from "dayjs";
 import { openingHours } from "../../utils/open-hours.js";
 import { hoursClick } from "./hours-click.js";
+import { scheduleFetchByDay } from "../../services/schedule-fetch-by-day.js";
 const hours = document.getElementById("hours");
 
-export function hoursLoad({ date }) {
+export function hoursLoad({ date, dailySchedules }) {
+  // percorre todos os horários
   const opening = openingHours.map((hour) => {
     // limpar lista de horarios
     hours.innerHTML = "";
 
-    //recupera houras
+    // Obtem lista de todos horarios ocupados
+    const unavailablesHours = dailySchedules.map((schedule) =>
+      dayjs(schedule.when).format("HH:mm"),
+    );
+
+    //recupera horas
     const [sheduleHour] = hour.split(":");
 
     // adiciona hora na data e verifica se esta no passado
-    const isHourPast = dayjs(date).add(sheduleHour, "hour").isAfter(dayjs());
+    const isHourPast = dayjs(date).add(sheduleHour, "hour").isBefore(dayjs());
+    const available = !unavailablesHours.includes(hour) && !isHourPast;
 
     // define se o horário esta disponivel
     return {
       hour,
-      available: isHourPast,
+      available,
     };
   });
 
