@@ -16,7 +16,7 @@
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
 "use strict";
-eval("__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var dayjs__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! dayjs */ \"./node_modules/dayjs/dayjs.min.js\");\n/* harmony import */ var dayjs__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(dayjs__WEBPACK_IMPORTED_MODULE_0__);\n/* harmony import */ var dayjs_locale_pt_br__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! dayjs/locale/pt-br */ \"./node_modules/dayjs/locale/pt-br.js\");\n/* harmony import */ var dayjs_locale_pt_br__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(dayjs_locale_pt_br__WEBPACK_IMPORTED_MODULE_1__);\n\n\ndayjs__WEBPACK_IMPORTED_MODULE_0___default().locale(\"pt-br\");\n\n//# sourceURL=webpack://hairday/./src/libs/dayjs.js?");
+eval("__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   \"default\": () => (__WEBPACK_DEFAULT_EXPORT__)\n/* harmony export */ });\n/* harmony import */ var dayjs__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! dayjs */ \"./node_modules/dayjs/dayjs.min.js\");\n/* harmony import */ var dayjs__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(dayjs__WEBPACK_IMPORTED_MODULE_0__);\n/* harmony import */ var dayjs_locale_pt_br__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! dayjs/locale/pt-br */ \"./node_modules/dayjs/locale/pt-br.js\");\n/* harmony import */ var dayjs_locale_pt_br__WEBPACK_IMPORTED_MODULE_1___default = /*#__PURE__*/__webpack_require__.n(dayjs_locale_pt_br__WEBPACK_IMPORTED_MODULE_1__);\n\n\ndayjs__WEBPACK_IMPORTED_MODULE_0___default().locale(\"pt-br\");\n/* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = ((dayjs__WEBPACK_IMPORTED_MODULE_0___default()));\n\n//# sourceURL=webpack://hairday/./src/libs/dayjs.js?");
 
 /***/ }),
 
@@ -27,7 +27,84 @@ eval("__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var dayj
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
 "use strict";
-eval("__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _libs_dayjs_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./libs/dayjs.js */ \"./src/libs/dayjs.js\");\n/* harmony import */ var _styles_global_css__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./styles/global.css */ \"./src/styles/global.css\");\n/* harmony import */ var _styles_form_css__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./styles/form.css */ \"./src/styles/form.css\");\n/* harmony import */ var _styles_schedule_css__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./styles/schedule.css */ \"./src/styles/schedule.css\");\n/* harmony import */ var dayjs__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! dayjs */ \"./node_modules/dayjs/dayjs.min.js\");\n/* harmony import */ var dayjs__WEBPACK_IMPORTED_MODULE_4___default = /*#__PURE__*/__webpack_require__.n(dayjs__WEBPACK_IMPORTED_MODULE_4__);\n\n\n//config Dayjs\n\n\n//css\n\n\n\n\nconsole.log(dayjs__WEBPACK_IMPORTED_MODULE_4___default().format(\"HH:mm\"));\n\n//# sourceURL=webpack://hairday/./src/main.js?");
+eval("__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _libs_dayjs_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./libs/dayjs.js */ \"./src/libs/dayjs.js\");\n/* harmony import */ var _styles_global_css__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./styles/global.css */ \"./src/styles/global.css\");\n/* harmony import */ var _styles_form_css__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./styles/form.css */ \"./src/styles/form.css\");\n/* harmony import */ var _styles_schedule_css__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./styles/schedule.css */ \"./src/styles/schedule.css\");\n/* harmony import */ var _modules_form_submit_js__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! ./modules/form/submit.js */ \"./src/modules/form/submit.js\");\n/* harmony import */ var _modules_form_date_change_js__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! ./modules/form/date-change.js */ \"./src/modules/form/date-change.js\");\n/* harmony import */ var _modules_page_load_js__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! ./modules/page-load.js */ \"./src/modules/page-load.js\");\n\n\n//config Dayjs\n\n\n//css\n\n\n\n\n//js\n\n\n\n\n//# sourceURL=webpack://hairday/./src/main.js?");
+
+/***/ }),
+
+/***/ "./src/modules/form/date-change.js":
+/*!*****************************************!*\
+  !*** ./src/modules/form/date-change.js ***!
+  \*****************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+eval("__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _schedule_load__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../schedule/load */ \"./src/modules/schedule/load.js\");\n\n// seleciona input data\nvar selectedDate = document.getElementById(\"date\");\n\n// recarrega a lista de horarios quando o input de data mudar\nselectedDate.onchange = function () {\n  return (0,_schedule_load__WEBPACK_IMPORTED_MODULE_0__.scheduleDays)();\n};\n\n//# sourceURL=webpack://hairday/./src/modules/form/date-change.js?");
+
+/***/ }),
+
+/***/ "./src/modules/form/hours-click.js":
+/*!*****************************************!*\
+  !*** ./src/modules/form/hours-click.js ***!
+  \*****************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+eval("__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   hoursClick: () => (/* binding */ hoursClick)\n/* harmony export */ });\nfunction hoursClick() {\n  var hours = document.querySelectorAll(\".hour-available\");\n  hours.forEach(function (available) {\n    available.addEventListener(\"click\", function (selected) {\n      // remove a classe hour-selected de todas as li não selecionadas\n      hours.forEach(function (hour) {\n        hour.classList.remove(\"hour-selected\");\n      });\n\n      // adiciona a classe hour-selected de todas as li selecionadas\n      selected.target.classList.add(\"hour-selected\");\n    });\n  });\n}\n\n//# sourceURL=webpack://hairday/./src/modules/form/hours-click.js?");
+
+/***/ }),
+
+/***/ "./src/modules/form/hours-load.js":
+/*!****************************************!*\
+  !*** ./src/modules/form/hours-load.js ***!
+  \****************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+eval("__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   hoursLoad: () => (/* binding */ hoursLoad)\n/* harmony export */ });\n/* harmony import */ var dayjs__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! dayjs */ \"./node_modules/dayjs/dayjs.min.js\");\n/* harmony import */ var dayjs__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(dayjs__WEBPACK_IMPORTED_MODULE_0__);\n/* harmony import */ var _utils_open_hours_js__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../../utils/open-hours.js */ \"./src/utils/open-hours.js\");\n/* harmony import */ var _hours_click_js__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ./hours-click.js */ \"./src/modules/form/hours-click.js\");\nfunction _slicedToArray(r, e) { return _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }\nfunction _nonIterableRest() { throw new TypeError(\"Invalid attempt to destructure non-iterable instance.\\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.\"); }\nfunction _unsupportedIterableToArray(r, a) { if (r) { if (\"string\" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return \"Object\" === t && r.constructor && (t = r.constructor.name), \"Map\" === t || \"Set\" === t ? Array.from(r) : \"Arguments\" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }\nfunction _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }\nfunction _iterableToArrayLimit(r, t) { var e = null == r ? null : \"undefined\" != typeof Symbol && r[Symbol.iterator] || r[\"@@iterator\"]; if (Array.isArray(r) && (null == e || e === (\"undefined\" != typeof Symbol && [][Symbol.iterator]) || e === [][\"@@iterator\"])) return r; if (null != e) { var l, n, i, a, u = [], o = !0, f = !1; try { if (i = (e = e.call(r)).next, 0 === t) { if (Object(e) !== e) return; o = !1; } else for (; !(o = (l = i.call(e)).done) && (u.push(l.value), u.length !== t); o = !0); } catch (r) { f = !0, n = r; } finally { try { if (!o && null != e[\"return\"] && (a = e[\"return\"](), Object(a) !== a)) return; } finally { if (f) throw n; } } return u; } }\n\n\n\nvar hours = document.getElementById(\"hours\");\nfunction hoursLoad(_ref) {\n  var date = _ref.date;\n  var opening = _utils_open_hours_js__WEBPACK_IMPORTED_MODULE_1__.openingHours.map(function (hour) {\n    // limpar lista de horarios\n    hours.innerHTML = \"\";\n\n    //recupera houras\n    var _hour$split = hour.split(\":\"),\n      _hour$split2 = _slicedToArray(_hour$split, 1),\n      sheduleHour = _hour$split2[0];\n\n    // adiciona hora na data e verifica se esta no passado\n    var isHourPast = dayjs__WEBPACK_IMPORTED_MODULE_0___default()(date).add(sheduleHour, \"hour\").isAfter(dayjs__WEBPACK_IMPORTED_MODULE_0___default()());\n\n    // define se o horário esta disponivel\n    return {\n      hour: hour,\n      available: isHourPast\n    };\n  });\n\n  // renderizar horarios\n  opening.forEach(function (_ref2) {\n    var hour = _ref2.hour,\n      available = _ref2.available;\n    var li = document.createElement(\"li\");\n    li.classList.add(\"hour\");\n    li.classList.add(available ? \"hour-available\" : \"hour-unavailable\");\n    li.textContent = hour;\n    if (hour === \"9:00\") {\n      hourHeaderAdd(\"Manhã\");\n    } else if (hour === \"13:00\") {\n      hourHeaderAdd(\"Manhã\");\n    } else if (hour === \"18:00\") {\n      hourHeaderAdd(\"Noite\");\n    }\n    hours.append(li);\n  });\n\n  //adiciona evento de click nos horaios disponiveis\n  (0,_hours_click_js__WEBPACK_IMPORTED_MODULE_2__.hoursClick)();\n}\nfunction hourHeaderAdd(title) {\n  var header = document.createElement(\"li\");\n  header.classList.add(\"hour-period\");\n  header.textContent = title;\n  hours.append(header);\n}\n\n//# sourceURL=webpack://hairday/./src/modules/form/hours-load.js?");
+
+/***/ }),
+
+/***/ "./src/modules/form/submit.js":
+/*!************************************!*\
+  !*** ./src/modules/form/submit.js ***!
+  \************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+eval("__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var dayjs__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! dayjs */ \"./node_modules/dayjs/dayjs.min.js\");\n/* harmony import */ var dayjs__WEBPACK_IMPORTED_MODULE_0___default = /*#__PURE__*/__webpack_require__.n(dayjs__WEBPACK_IMPORTED_MODULE_0__);\nfunction _slicedToArray(r, e) { return _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }\nfunction _nonIterableRest() { throw new TypeError(\"Invalid attempt to destructure non-iterable instance.\\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.\"); }\nfunction _unsupportedIterableToArray(r, a) { if (r) { if (\"string\" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return \"Object\" === t && r.constructor && (t = r.constructor.name), \"Map\" === t || \"Set\" === t ? Array.from(r) : \"Arguments\" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }\nfunction _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }\nfunction _iterableToArrayLimit(r, t) { var e = null == r ? null : \"undefined\" != typeof Symbol && r[Symbol.iterator] || r[\"@@iterator\"]; if (Array.isArray(r) && (null == e || e === (\"undefined\" != typeof Symbol && [][Symbol.iterator]) || e === [][\"@@iterator\"])) return r; if (null != e) { var l, n, i, a, u = [], o = !0, f = !1; try { if (i = (e = e.call(r)).next, 0 === t) { if (Object(e) !== e) return; o = !1; } else for (; !(o = (l = i.call(e)).done) && (u.push(l.value), u.length !== t); o = !0); } catch (r) { f = !0, n = r; } finally { try { if (!o && null != e[\"return\"] && (a = e[\"return\"](), Object(a) !== a)) return; } finally { if (f) throw n; } } return u; } }\n\nvar form = document.querySelector(\"form\");\nvar selectedDate = document.getElementById(\"date\");\nvar clientName = document.getElementById(\"client\");\n\n// data atual para input\nvar inputToday = dayjs__WEBPACK_IMPORTED_MODULE_0___default()(new Date()).format(\"YYYY-MM-DD\");\n\n// carrega a data atual\nselectedDate.value = inputToday;\nselectedDate.min = inputToday;\n\n// previne recarregar form\nform.onsubmit = function (event) {\n  event.preventDefault();\n  try {\n    // recupera nome cliente\n    var name = clientName.value.trim();\n    console.log(name);\n    if (!name) {\n      return alert(\"Informe seu nome\");\n    }\n\n    // recupera hora selecionada\n    var hourSelected = document.querySelector(\".hour-selected\");\n    if (!hourSelected) {\n      return alert(\"Informe a hora\");\n    }\n\n    // recuperar somente a hora\n    var _hourSelected$innerTe = hourSelected.innerText.split(\":\"),\n      _hourSelected$innerTe2 = _slicedToArray(_hourSelected$innerTe, 1),\n      hour = _hourSelected$innerTe2[0];\n\n    //inserir a hora a data\n    var when = dayjs__WEBPACK_IMPORTED_MODULE_0___default()(selectedDate.value).add(hour, \"hour\");\n\n    //gera id\n    var id = new Date().getTime();\n    console.log({\n      id: id,\n      name: name,\n      when: when\n    });\n  } catch (error) {\n    alert(\"Não foi possivel agendar\");\n    console.log(error);\n  }\n};\n\n//# sourceURL=webpack://hairday/./src/modules/form/submit.js?");
+
+/***/ }),
+
+/***/ "./src/modules/page-load.js":
+/*!**********************************!*\
+  !*** ./src/modules/page-load.js ***!
+  \**********************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+eval("__webpack_require__.r(__webpack_exports__);\n/* harmony import */ var _schedule_load_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./schedule/load.js */ \"./src/modules/schedule/load.js\");\n\ndocument.addEventListener(\"DOMContentLoaded\", function () {\n  (0,_schedule_load_js__WEBPACK_IMPORTED_MODULE_0__.scheduleDays)();\n});\n\n//# sourceURL=webpack://hairday/./src/modules/page-load.js?");
+
+/***/ }),
+
+/***/ "./src/modules/schedule/load.js":
+/*!**************************************!*\
+  !*** ./src/modules/schedule/load.js ***!
+  \**************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+eval("__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   scheduleDays: () => (/* binding */ scheduleDays)\n/* harmony export */ });\n/* harmony import */ var _form_hours_load_js__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../form/hours-load.js */ \"./src/modules/form/hours-load.js\");\n\n\n// seleciona o input de data\nvar selectedDate = document.getElementById(\"date\");\nfunction scheduleDays() {\n  // obtem a data do input\n  var date = selectedDate.value;\n\n  // renderiza horas disponiveis\n  (0,_form_hours_load_js__WEBPACK_IMPORTED_MODULE_0__.hoursLoad)({\n    date: date\n  });\n}\n\n//# sourceURL=webpack://hairday/./src/modules/schedule/load.js?");
+
+/***/ }),
+
+/***/ "./src/utils/open-hours.js":
+/*!*********************************!*\
+  !*** ./src/utils/open-hours.js ***!
+  \*********************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+eval("__webpack_require__.r(__webpack_exports__);\n/* harmony export */ __webpack_require__.d(__webpack_exports__, {\n/* harmony export */   openingHours: () => (/* binding */ openingHours)\n/* harmony export */ });\nvar openingHours = [\"9:00\", \"10:00\", \"11:00\", \"12:00\", \"13:00\", \"14:00\", \"15:00\", \"16:00\", \"17:00\", \"18:00\", \"19:00\", \"20:00\", \"21:00\"];\n\n//# sourceURL=webpack://hairday/./src/utils/open-hours.js?");
 
 /***/ }),
 
